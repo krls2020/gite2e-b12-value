@@ -10,6 +10,8 @@ zerops:
       ports:
         - port: 3000
           httpSupport: true
+      envVariables:
+        OVEN_API_KEY: ${OVEN_API_KEY_SECRET}
       start: npm start
 
   # Development in Mate: each branch runs in one container of the dev pool.
@@ -39,4 +41,6 @@ zerops:
           httpSupport: true
         - port: 4010
           httpSupport: true
+      envVariables:
+        OVEN_API_KEY: ${OVEN_API_KEY_SECRET}
       start: zcp-devsup run
